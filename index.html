@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- Login Page -->
+    <div id="login-page" class="page card">
+      <h2>🔑 Login</h2>
+      <input type="text" id="login-username" placeholder="Username">
+      <input type="password" id="login-password" placeholder="Password">
+      <button class="btn primary" onclick="login()">Login</button>
+      <p>Don’t have an account? <a href="#" onclick="showSignup()">Signup here</a></p>
+    </div>
+
+    <!-- Signup Page -->
+    <div id="signup-page" class="page card" style="display:none;">
+      <h2>📝 Signup</h2>
+      <input type="text" id="signup-username" placeholder="Username">
+      <input type="password" id="signup-password" placeholder="Password">
+      <button class="btn success" onclick="signup()">Signup</button>
+      <p>Already have an account? <a href="#" onclick="showLogin()">Login here</a></p>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" class="page" style="display:none;">
+      <div class="navbar">
+        <h1>💰 Expense Tracker</h1>
+        <button class="btn danger" onclick="logout()">Logout</button>
+      </div>
+
+      <div class="card">
+        <h3>Add Expense</h3>
+        <input type="text" id="title" placeholder="Expense Title">
+        <input type="number" id="amount" placeholder="Amount">
+
+        <select id="category">
+          <option value="Groceries">🛒 Groceries</option>
+          <option value="Food">🍔 Food</option>
+          <option value="Transport">🚗 Transport</option>
+          <option value="Bills">💡 Bills & Utilities</option>
+          <option value="Shopping">🛍️ Shopping</option>
+          <option value="Health">💊 Health</option>
+          <option value="Others">✨ Others</option>
+        </select>
+
+        <button class="btn primary" onclick="addExpense()">➕ Add Expense</button>
+      </div>
+
+      <div class="card">
+        <h3>Expense List</h3>
+        <ul id="expense-list"></ul>
+        <h3>Total: ₹<span id="total">0</span></h3>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

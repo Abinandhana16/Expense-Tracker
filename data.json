@@ -1,0 +1,14 @@
+[
+  {
+    "title": "food",
+    "amount": 500,
+    "category": "Food",
+    "userId": "1759423412048"
+  },
+  {
+    "title": "grocery",
+    "amount": 300,
+    "category": "Groceries",
+    "userId": "1759423412048"
+  }
+]
